@@ -1,0 +1,2 @@
+# MercadoAssign2.1_HealthGroup
+A [project](https://livecodes.io/?x=https://github.com/LannaMer/mercado_assign2-1_healthgroup/tree/gh-pages/src) created by [Lanna Alexa Mercado](https://github.com/LannaMer) on [LiveCodes](https://livecodes.io).
